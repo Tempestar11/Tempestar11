@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Tempestar11
 - 👀 I like guitars and planes
-- 🌱 I’m currently learning Computer Science with Cybersecurity
+- 🌱 I’m a Cybersecurity Graduate!
 - 💞️ I’m looking to collaborate on anything
 - 📫 How to reach me: kokkenneth04@gmail.com
 - 😄 Pronouns: He/Him
